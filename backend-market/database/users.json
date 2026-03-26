@@ -19,5 +19,12 @@
     "email": "hello@mail.ru",
     "passwordHash": "$2b$10$41BKLm/gBdqkakZE3MCN7.WcL..kT7s6WTypJ7yCG26cdOuRKwIfS",
     "createdAt": "2026-03-11T19:49:30.369Z"
+  },
+  {
+    "id": "user_1774508777301_235",
+    "username": "testexpress",
+    "email": "testexpress@test.com",
+    "passwordHash": "$2b$10$YwJEzpQqPJcqWjAjjNF6i.FKsYPBGYR9IxVjgzXoSRb2VsDZfhehG",
+    "createdAt": "2026-03-26T07:06:17.301Z"
   }
 ]

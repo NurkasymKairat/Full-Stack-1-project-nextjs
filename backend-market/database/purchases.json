@@ -1,0 +1,42 @@
+[
+  {
+    "id": "purchase_1773255953425_1936",
+    "userId": "user_1773255435202_4043",
+    "productId": 11,
+    "productName": "iPad Pro 2022 12.9\"",
+    "price": "600000",
+    "purchaseDate": "2026-03-11T19:05:53.425Z"
+  },
+  {
+    "id": "purchase_1773258538607_9380",
+    "userId": "user_1773255435202_4043",
+    "productId": 8,
+    "productName": "DJI Mavic Pro 2",
+    "price": "540000",
+    "purchaseDate": "2026-03-11T19:48:58.608Z"
+  },
+  {
+    "id": "purchase_1773259400591_4002",
+    "userId": "user_1773258570368_7888",
+    "productId": 17,
+    "productName": "Mavic 2 pro",
+    "price": "300000",
+    "purchaseDate": "2026-03-11T20:03:20.591Z"
+  },
+  {
+    "id": "purchase_1773259664103_4616",
+    "userId": "user_1773258570368_7888",
+    "productId": 18,
+    "productName": "Iphone 17 pro",
+    "price": "8000000",
+    "purchaseDate": "2026-03-11T20:07:44.103Z"
+  },
+  {
+    "id": "purchase_1773296380314_6511",
+    "userId": "user_1773255435202_4043",
+    "productId": 12,
+    "productName": "iPad Air",
+    "price": "380000",
+    "purchaseDate": "2026-03-12T06:19:40.314Z"
+  }
+]

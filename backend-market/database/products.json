@@ -1,0 +1,400 @@
+[
+  {
+    "id": 1,
+    "name": "iPhone 15 Pro",
+    "img": "/img/products/phone1.png",
+    "option": [
+      "A16 Bionic",
+      "48 MP"
+    ],
+    "corpus": "Керамика",
+    "size": "6.1\"",
+    "color": "Чёрный",
+    "battery": "3200 mAh",
+    "tips": "eSIM",
+    "price": 550000,
+    "category": "phones",
+    "description": "Флагманский смартфон Apple с чипом A16 Bionic",
+    "quantity": 20,
+    "comments": [],
+    "averageRating": 0
+  },
+  {
+    "id": 3,
+    "name": "iPhone 14",
+    "img": "/img/products/phone3.png",
+    "option": [
+      "A15 Bionic",
+      "12 MP"
+    ],
+    "corpus": "Алюминий",
+    "size": "6.1\"",
+    "color": "Синий",
+    "battery": "3279 mAh",
+    "tips": "Nano-SIM",
+    "price": "450000",
+    "category": "phones",
+    "description": "Базовая модель iPhone 14 с чипом A15 Bionic",
+    "quantity": 25,
+    "comments": [],
+    "averageRating": 0
+  },
+  {
+    "id": 4,
+    "name": "iPhone 13 Mini",
+    "img": "/img/products/phone4.png",
+    "option": [
+      "A15 Bionic",
+      "12 MP"
+    ],
+    "corpus": "Алюминий",
+    "size": "5.4\"",
+    "color": "Красный",
+    "battery": "2438 mAh",
+    "tips": "Nano-SIM",
+    "price": "350000",
+    "category": "phones",
+    "description": "Компактный iPhone 13 Mini",
+    "quantity": 30,
+    "comments": [],
+    "averageRating": 0
+  },
+  {
+    "id": 5,
+    "name": "iPhone 13",
+    "img": "/img/products/phone5.png",
+    "option": [
+      "A15 Bionic",
+      "12 MP"
+    ],
+    "corpus": "Алюминий",
+    "size": "6.1\"",
+    "color": "Зелёный",
+    "battery": "3240 mAh",
+    "tips": "Nano-SIM",
+    "price": "400000",
+    "category": "phones",
+    "description": "iPhone 13 с чипом A15 Bionic",
+    "quantity": 20,
+    "comments": [],
+    "averageRating": 0
+  },
+  {
+    "id": 6,
+    "name": "DJI Mavic Air 2",
+    "img": "/img/products/drone1.png",
+    "option": [
+      "4K Camera",
+      "34 min"
+    ],
+    "corpus": "Пластик",
+    "size": "Складной",
+    "color": "Серый",
+    "battery": "3500 mAh",
+    "tips": "GPS",
+    "price": "310000",
+    "category": "drones",
+    "description": "Компактный дрон с 4K камерой",
+    "quantity": 10,
+    "comments": [],
+    "averageRating": 0
+  },
+  {
+    "id": 7,
+    "name": "DJI Mavic Pro",
+    "img": "/img/products/drone2.png",
+    "option": [
+      "4K Camera",
+      "27 min"
+    ],
+    "corpus": "Пластик",
+    "size": "Складной",
+    "color": "Серый",
+    "battery": "3830 mAh",
+    "tips": "OcuSync",
+    "price": "350000",
+    "category": "drones",
+    "description": "Профессиональный дрон DJI Mavic Pro",
+    "quantity": 8,
+    "comments": [],
+    "averageRating": 0
+  },
+  {
+    "id": 8,
+    "name": "DJI Mavic Pro 2",
+    "img": "/img/products/drone3.png",
+    "option": [
+      "4K Camera",
+      "31 min"
+    ],
+    "corpus": "Пластик",
+    "size": "Складной",
+    "color": "Серый",
+    "battery": "3850 mAh",
+    "tips": "Zoom 100x",
+    "price": "540000",
+    "category": "drones",
+    "description": "DJI Mavic Pro 2 с оптическим зумом",
+    "quantity": 4,
+    "comments": [],
+    "averageRating": 0
+  },
+  {
+    "id": 9,
+    "name": "DJI Mavic Pro 3",
+    "img": "/img/products/drone4.png",
+    "option": [
+      "5.1K Video",
+      "46 min"
+    ],
+    "corpus": "Пластик",
+    "size": "Складной",
+    "color": "Серый",
+    "battery": "5000 mAh",
+    "tips": "ProRes",
+    "price": "820000",
+    "category": "drones",
+    "description": "Флагманский дрон с 5.1K видео и ProRes",
+    "quantity": 3,
+    "comments": [],
+    "averageRating": 0
+  },
+  {
+    "id": 10,
+    "name": "iPad Pro 2022 11\"",
+    "img": "/img/products/ipad1.png",
+    "option": [
+      "M2 Chip",
+      "12 MP"
+    ],
+    "corpus": "Алюминий",
+    "size": "11\"",
+    "color": "Space Gray",
+    "battery": "7538 mAh",
+    "tips": "Wi-Fi + 5G",
+    "price": "500000",
+    "category": "ipads",
+    "description": "iPad Pro 11 дюймов с чипом M2",
+    "quantity": 12,
+    "comments": [],
+    "averageRating": 0
+  },
+  {
+    "id": 11,
+    "name": "iPad Pro 2022 12.9\"",
+    "img": "/img/products/ipad2.png",
+    "option": [
+      "M2 Chip",
+      "12 MP"
+    ],
+    "corpus": "Алюминий",
+    "size": "12.9\"",
+    "color": "Silver",
+    "battery": "10758 mAh",
+    "tips": "Wi-Fi",
+    "price": "600000",
+    "category": "ipads",
+    "description": "iPad Pro 12.9 дюймов с чипом M2",
+    "quantity": 9,
+    "comments": [],
+    "averageRating": 0
+  },
+  {
+    "id": 12,
+    "name": "iPad Air",
+    "img": "/img/products/ipad3.png",
+    "option": [
+      "M1 Chip",
+      "12 MP"
+    ],
+    "corpus": "Алюминий",
+    "size": "10.9\"",
+    "color": "Blue",
+    "battery": "7606 mAh",
+    "tips": "Wi-Fi",
+    "price": "380000",
+    "category": "ipads",
+    "description": "iPad Air с чипом M1",
+    "quantity": 17,
+    "comments": [],
+    "averageRating": 0
+  },
+  {
+    "id": 13,
+    "name": "Apple Watch Ultra 3",
+    "img": "/img/products/watch1.png",
+    "option": [
+      "S8 Chip",
+      "GPS"
+    ],
+    "corpus": "Титан",
+    "size": "49mm",
+    "color": "Титан",
+    "battery": "542 mAh",
+    "tips": "LTE",
+    "price": "450000",
+    "category": "watches",
+    "description": "Apple Watch Ultra с титановым корпусом",
+    "quantity": 10,
+    "comments": [],
+    "averageRating": 0,
+    "image": "/img/products/watch1.png"
+  },
+  {
+    "id": 14,
+    "name": "Apple Watch Series 8",
+    "img": "/img/products/watch2.png",
+    "option": [
+      "S8 Chip",
+      "GPS"
+    ],
+    "corpus": "Алюминий",
+    "size": "45mm",
+    "color": "Midnight",
+    "battery": "308 mAh",
+    "tips": "Bluetooth",
+    "price": "280000",
+    "category": "watches",
+    "description": "Apple Watch Series 8 с GPS",
+    "quantity": 15,
+    "comments": [],
+    "averageRating": 0
+  },
+  {
+    "id": 15,
+    "name": "Apple Watch SE",
+    "img": "/img/products/watch3.png",
+    "option": [
+      "S8 Chip",
+      "GPS"
+    ],
+    "corpus": "Алюминий",
+    "size": "44mm",
+    "color": "Starlight",
+    "battery": "296 mAh",
+    "tips": "Bluetooth",
+    "price": "180000",
+    "category": "watches",
+    "description": "Доступные Apple Watch SE",
+    "quantity": 25,
+    "comments": [],
+    "averageRating": 0
+  },
+  {
+    "id": 16,
+    "name": "Apple Watch Series 7",
+    "img": "/img/products/watch4.png",
+    "option": [
+      "S7 Chip",
+      "GPS"
+    ],
+    "corpus": "Алюминий",
+    "size": "41mm",
+    "color": "Green",
+    "battery": "284 mAh",
+    "tips": "Bluetooth",
+    "price": "220000",
+    "category": "watches",
+    "description": "Apple Watch Series 7 с GPS",
+    "quantity": 20,
+    "comments": [],
+    "averageRating": 0
+  },
+  {
+    "id": 17,
+    "name": "Mavic 2 pro",
+    "description": "Drone cinema",
+    "price": "300000",
+    "image": "https://7rzpr4he2d.ufs.sh/f/LTzVa30ig4vh9cjzgDA6iPAehxJ25oKmq3EkdZ1HGvjpYXcr",
+    "img": "https://7rzpr4he2d.ufs.sh/f/LTzVa30ig4vh9cjzgDA6iPAehxJ25oKmq3EkdZ1HGvjpYXcr",
+    "quantity": 9,
+    "option": [],
+    "corpus": "",
+    "size": "",
+    "color": "Black",
+    "battery": "",
+    "tips": "",
+    "category": "drones",
+    "sellerId": "user_1773255435202_4043",
+    "sellerName": "Kairat",
+    "comments": [
+      {
+        "id": "comment_1773259330809_6394",
+        "userId": "user_1773258570368_7888",
+        "username": "Ali",
+        "comment": "Good",
+        "rating": 4,
+        "createdAt": "2026-03-11T20:02:10.810Z"
+      },
+      {
+        "id": "comment_1773259345461_9261",
+        "userId": "user_1773258570368_7888",
+        "username": "Ali",
+        "comment": "Bad",
+        "rating": 2,
+        "createdAt": "2026-03-11T20:02:25.461Z"
+      },
+      {
+        "id": "comment_1773259384170_8181",
+        "userId": "user_1773258570368_7888",
+        "username": "Ali",
+        "comment": "dsadasd",
+        "rating": 4,
+        "createdAt": "2026-03-11T20:03:04.170Z"
+      }
+    ],
+    "averageRating": 3.3,
+    "createdAt": "2026-03-11T19:24:35.766Z"
+  },
+  {
+    "id": 18,
+    "name": "Iphone 17 pro",
+    "description": "New phone",
+    "price": "8000000",
+    "image": "https://7rzpr4he2d.ufs.sh/f/LTzVa30ig4vhDNVz0ec0M4PsBTUfg9X8LWeYqd6cIG1NhxFA",
+    "img": "https://7rzpr4he2d.ufs.sh/f/LTzVa30ig4vhDNVz0ec0M4PsBTUfg9X8LWeYqd6cIG1NhxFA",
+    "quantity": 9,
+    "option": [],
+    "corpus": "",
+    "size": "",
+    "color": "Sillver",
+    "battery": "",
+    "tips": "",
+    "category": "phones",
+    "sellerId": "user_1773258570368_7888",
+    "sellerName": "Ali",
+    "comments": [
+      {
+        "id": "comment_1773259645048_3117",
+        "userId": "user_1773258570368_7888",
+        "username": "Ali",
+        "comment": "So expensive",
+        "rating": 1,
+        "createdAt": "2026-03-11T20:07:25.048Z"
+      }
+    ],
+    "averageRating": 1,
+    "createdAt": "2026-03-11T20:06:48.960Z"
+  },
+  {
+    "id": 19,
+    "name": "Dji mavic",
+    "description": "Cinematic Drone",
+    "price": "3500000",
+    "image": "https://7rzpr4he2d.ufs.sh/f/LTzVa30ig4vhOPm91eTUaJ7gFSBow9bYHi64Vjh31MZfl8A5",
+    "img": "https://7rzpr4he2d.ufs.sh/f/LTzVa30ig4vhOPm91eTUaJ7gFSBow9bYHi64Vjh31MZfl8A5",
+    "quantity": 10,
+    "option": [],
+    "corpus": "",
+    "size": "",
+    "color": "black",
+    "battery": "",
+    "tips": "",
+    "category": "drones",
+    "sellerId": "user_1773255435202_4043",
+    "sellerName": "Kairat",
+    "comments": [],
+    "averageRating": 0,
+    "createdAt": "2026-03-12T06:22:44.915Z"
+  }
+]

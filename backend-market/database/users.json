@@ -1,0 +1,23 @@
+[
+  {
+    "id": "user_1773255106389_1267",
+    "username": "kairat",
+    "email": "nurkasymkairat@669gmail.com",
+    "passwordHash": "$2b$10$YE0ILZjhwQxy2gr97fq15.UQzrenSKhIlZPjLDWnBaJv.no7zWs3.",
+    "createdAt": "2026-03-11T18:51:46.390Z"
+  },
+  {
+    "id": "user_1773255435202_4043",
+    "username": "Kairat",
+    "email": "test@mail.ru",
+    "passwordHash": "$2b$10$Er8L0WHJ2uLyAXK.xAN2puDfc5j3H/UTXS5Ys8/A3zYwiu/MdR2GS",
+    "createdAt": "2026-03-11T18:57:15.203Z"
+  },
+  {
+    "id": "user_1773258570368_7888",
+    "username": "Ali",
+    "email": "hello@mail.ru",
+    "passwordHash": "$2b$10$41BKLm/gBdqkakZE3MCN7.WcL..kT7s6WTypJ7yCG26cdOuRKwIfS",
+    "createdAt": "2026-03-11T19:49:30.369Z"
+  }
+]

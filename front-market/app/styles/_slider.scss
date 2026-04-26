@@ -1,0 +1,64 @@
+.slider {
+  &_title {
+    font-weight: 900;
+    font-size: 1.4rem;
+    color: $colorBlack;
+  }
+  &_wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  &_container {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+  }
+
+  &_track {
+    display: flex;
+    gap: 2rem;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    padding: 1rem 0;
+    scrollbar-width: none;
+    &::-webkit-scrollbar {
+      display: none;
+    }
+  }
+
+  &_nav {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 5;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 0.5rem;
+
+    &::before {
+      content: "";
+      display: block;
+      width: 0;
+      height: 0;
+      border-top: 15px solid transparent;
+      border-bottom: 15px solid transparent;
+    }
+
+    &_prev {
+      left: 0;
+      &::before {
+        border-right: 15px solid #2d2e32;
+      }
+    }
+
+    &_next {
+      right: 0;
+      &::before {
+        border-left: 15px solid #2d2e32;
+      }
+    }
+  }
+}

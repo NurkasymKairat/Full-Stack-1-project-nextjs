@@ -1,0 +1,41 @@
+.gadjet {
+  padding: 3rem 0;
+  &_wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  &_info {
+    text-align: center;
+    margin-bottom: 2rem;
+  }
+
+  &_title {
+    font-weight: 600;
+    font-size: calc(9vw + 1vh);
+
+    background: linear-gradient(90.42deg, #ffb6ff 1.74%, #b74bff 120.19%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    color: #b74bff;
+  }
+
+  &_subtitle {
+    font-weight: 600;
+    font-size: calc(3vw + 1vh);
+
+    background: linear-gradient(90.42deg, #ffb6ff 1.74%, #b74bff 120.19%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  &_img {
+    text-align: center;
+    img {
+      width: 80%;
+    }
+  }
+}

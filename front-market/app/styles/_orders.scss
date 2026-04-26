@@ -1,0 +1,28 @@
+.orders {
+  padding: 20px;
+
+  h2 {
+    margin-bottom: 1rem;
+  }
+}
+
+.orders-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.order-item {
+  border: 1px solid #ccc;
+  padding: 10px;
+  border-radius: 5px;
+}
+
+.order-item-details {
+  margin-left: 20px;
+}
+
+.no-orders {
+  text-align: center;
+  color: #666;
+}

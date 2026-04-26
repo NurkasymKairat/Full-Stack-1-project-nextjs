@@ -1,0 +1,227 @@
+@use "sass:math";
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&display=swap");
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Montserrat", sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+@function toRem($number) {
+  $result: math.div($number, 16);
+  @return $result * 1rem;
+}
+
+.loader {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 9999;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(255, 255, 255, 0.8);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  svg {
+    width: 10rem;
+    display: block;
+  }
+}
+
+.popup-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(0, 0, 0, 0.7);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+  line-height: 1.1em;
+}
+
+.modal-container {
+  position: relative;
+  z-index: 1000;
+  margin: 0 auto;
+  min-width: toRem(500);
+  max-width: 95% !important;
+  min-height: 6rem;
+  background: #FFFFFF;
+  text-align: center;
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: toRem(37);
+  border: 0.5rem solid #ffffff;
+}
+
+.close-btn {
+  width: 2rem;
+  height: 2rem;
+  border: none;
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  cursor: pointer;
+  background: url("/icons/close.svg") no-repeat center/contain;
+  transition: .4s ease-in-out;
+  z-index: 55;
+
+  &:hover {
+    opacity: .7;
+  }
+}
+
+.container {
+  max-width: 73.125rem;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+
+.btn {
+  width: 5rem;
+  height: 3.5rem;
+  background: #eb2d66;
+  box-shadow: 0 7px 35px rgba(235, 45, 102, 0.35);
+}
+
+input[type="number"]::-webkit-outer-spin-button,
+input[type="number"]::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+input[type="number"] {
+  -moz-appearance: textfield;
+}
+
+.form {
+  padding: 1rem 0;
+  &_title {
+    text-transform: uppercase;
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #0b090a;
+  }
+
+  .title-success {
+    font-size: 1.3rem;
+  }
+
+  .not-register {
+    display: block;
+    position: relative;
+    z-index: 100;
+    cursor: pointer;
+    font-size: 1rem;
+    text-decoration: none;
+    color: #0b090a;
+    border-bottom: 0.1rem solid #0b090a;
+  }
+
+  &_wrapper {
+    padding-top: 2rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+  }
+
+  .form-group {
+    position: relative;
+    z-index: 50;
+    margin: 0 0 1rem 0;
+    display: inline-flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    input {
+      position: relative;
+      z-index: 10;
+      display: block;
+      text-align: left;
+      outline: none;
+      width: 25rem;
+      border-radius: toRem(17);
+      border: toRem(2.5) solid #0b090a;
+      background: rgba(255, 255, 255, 0);
+      font-size: 1rem;
+      outline: none;
+      padding: 0.7rem toRem(25) 0.7rem toRem(25);
+      color: #000;
+      font-family: "Montserrat", sans-serif;
+
+      &::placeholder {
+        font-size: 1rem;
+        color: #000;
+        font-family: "Montserrat", sans-serif;
+      }
+    }
+
+    svg {
+      width: 1.8rem;
+      height: 1.8rem;
+      position: absolute;
+      top: 25%;
+      right: 0;
+      display: block;
+      color: #fff;
+    }
+
+    button {
+      outline: none;
+      border: none;
+      font-size: 1.2rem;
+      font-family: "Montserrat", sans-serif;
+      color: #FFFFFF;
+      padding: 1rem 2rem;
+      background: #eb2d66;
+      box-shadow: 0 7px 35px rgba(235, 45, 102, 0.35);
+      cursor: pointer;
+      text-transform: uppercase;
+      border-radius: 1rem;
+      transition: 0.2s linear;
+      &:hover,
+      &:active {
+        background-color: #fff;
+        color: #ef4444;
+      }
+    }
+
+    .error {
+      margin-top: 0.8rem;
+      color: #ef4444;
+      font-size: 1rem;
+    }
+  }
+}
+
+@import "./base/variable";
+
+@import "./navbar";
+@import "./intro";
+@import "./slider";
+@import "./blank";
+@import "./product";
+@import "./catalog";
+@import "./carter";
+@import "./gadjet";
+@import "./product-detail";
+@import "./about";
+@import "./footer";
+@import "./policy";
+@import "./cart";
+@import "./orders";
+@import "./admin";
+
+@import './base/media';
